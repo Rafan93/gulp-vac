@@ -26,7 +26,7 @@ Només et pots menjar el que és més petit que tu. Cada objecte porta un númer
 - Mapes infinits en 6 mons diferents: cuina, habitació de joguines, platja, jardí, ciutat i espai.
 - Nivells infinits: el monstre conserva la mida d'un mapa al següent i tot el que l'envolta també creix. El progrés es guarda: si perds, tornes a provar el mateix nivell.
 - Combos, mode febre, imants i rellotges que donen temps extra.
-- Millores de velocitat, succió i monedes, i una botiga amb 12 aspectes per comprar amb les monedes que guanyes.
+- Millores de velocitat, succió i monedes, i un gatxapó de càpsules amb 20 aspectes de 4 rareses (comú, rar, èpic i llegendari) que obres amb les monedes que guanyes.
 - Recompenses diàries.
 - En anglès i castellà, segons l'idioma del jugador.
 
